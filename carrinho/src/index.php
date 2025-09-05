@@ -114,9 +114,8 @@ function aplicarCupom(string $cupom, float &$desconto): string
     return 'Cupom inválido.<br>';
 }
 
-// -------------------------
-// Casos de uso (testes)
-// -------------------------
+
+// Casos de uso
 
 echo adicionarItem($carrinho, $produtos, 1, 2); // Caso 1
 echo adicionarItem($carrinho, $produtos, 3, 10); // Caso 2
